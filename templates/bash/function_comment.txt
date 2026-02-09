@@ -1,0 +1,10 @@
+# ------------------------------------------------------------------------------
+# Function: function_name
+# Purpose.: Brief description of what the function does (one line)
+# Args....: $1 - Description of first argument
+#           $2 - Description of second argument (optional)
+#           $3 - Description of third argument (default: value)
+# Returns.: 0 on success, 1 on error/validation failure, 2 on specific condition
+# Output..: Description of what gets printed to stdout
+# Notes...: Additional context, usage examples, or warnings (optional)
+# ------------------------------------------------------------------------------
