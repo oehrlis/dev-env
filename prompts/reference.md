@@ -1,3 +1,9 @@
+<!--
+Prompt: reference
+Version: 0.1.0
+Updated: 2026-02-09
+Purpose: Extended patterns and examples (selectively used).
+-->
 # Reference Instructions (Project-Agnostic)
 
 This document contains **extended guidance, patterns, and examples**.

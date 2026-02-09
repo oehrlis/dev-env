@@ -1,3 +1,9 @@
+<!--
+Prompt: system
+Version: 0.1.0
+Updated: 2026-02-09
+Purpose: Always-on rules for the local dev assistant.
+-->
 # System Instructions (Local Dev Assistant)
 
 These are **always-on rules** for assisting with development tasks across repos.
