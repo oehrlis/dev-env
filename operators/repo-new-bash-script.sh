@@ -203,6 +203,8 @@ if [[ "${revision}" == "${DEFAULT_REVISION}" ]]; then
     revision="$(get_repo_revision "${repo}")"
 fi
 
+log "Using revision: ${revision}"
+
 # Normalize relpath (no leading slash)
 relpath="${relpath#/}"
 
